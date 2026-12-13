@@ -81,7 +81,7 @@ lib/
     Bash
 
     ```
-    git clone [https://github.com/Nei1eveN/libri_ai.git](https://github.com/Nei1eveN/libri_ai.git)
+    git clone https://github.com/Nei1eveN/libri_ai.git
     cd libri_ai
 
     ```
